@@ -1,6 +1,6 @@
 # kenny-sieu-portfolio
 
-My portfolio. The home page is an editing timeline: each project is a clip, and the playhead scrubs through them.
+My portfolio. The home page is an editing timeline: each project is a clip, and the playhead scrubs through them. 
 
 Built with React and Vite, with plain CSS and no UI library.
 
